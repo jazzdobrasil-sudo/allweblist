@@ -1,0 +1,56 @@
+{
+  "name": "allweblist",
+  "version": "1.0.0",
+  "description": "Automated self-filling web directory for allweblist.org",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "drizzle-kit push:pg",
+    "db:studio": "drizzle-kit studio",
+    "db:setup": "tsx scripts/setup-db.ts",
+    "db:seed": "tsx scripts/seed.ts",
+    "type-check": "tsc --noEmit",
+    "vercel:pull": "vercel env pull .env.local",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@vercel/postgres": "^0.9.0",
+    "drizzle-orm": "^0.32.1",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.7.2",
+    "puppeteer-core": "^22.12.1",
+    "@sparticuz/chromium": "^123.0.1",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.6.3",
+    "react-hook-form": "^7.52.1",
+    "zod": "^3.23.8",
+    "@hookform/resolvers": "^3.9.0",
+    "lucide-react": "^0.408.0",
+    "sharp": "^0.33.4",
+    "date-fns": "^3.6.0",
+    "use-debounce": "^10.0.1",
+    "react-hot-toast": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/bcryptjs": "^2.4.6",
+    "typescript": "^5.5.3",
+    "drizzle-kit": "^0.23.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
